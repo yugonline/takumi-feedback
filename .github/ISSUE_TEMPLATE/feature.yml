@@ -1,0 +1,22 @@
+name: Feature request
+description: Something Takumi should do, or do better.
+labels: ["feature", "triage"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like?
+      placeholder: "Clicking a PDF in the sidebar should open it full-window."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter to you?
+      description: What are you trying to do? How do you work around it today?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options: [Mac, iPhone, iPad, Windows, Linux, Android, Terminal (tk), All]

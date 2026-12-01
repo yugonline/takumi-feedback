@@ -1,0 +1,46 @@
+name: Bug
+description: Something in Takumi is broken or behaves unexpectedly.
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: "In Zen mode I drag to select two lines, and the selection runs to the end of the note."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a long note
+        2. Switch to Zen (⌘E)
+        3. Drag across two lines
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options: [Mac, iPhone, iPad, Windows, Linux, Android, Terminal (tk)]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      multiple: true
+      options: [Craft, Zen, Locked In, Not sure]
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Takumi → About Takumi on Mac, or Settings on iPhone. "Don't know" is fine.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag images or a short screen recording here. Blur anything private.
