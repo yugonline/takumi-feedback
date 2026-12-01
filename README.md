@@ -4,6 +4,8 @@ Takumi is a fast Markdown app for notes and reading, built on plain files you ow
 
 This repository is where you report bugs, ask for features and ask questions. The app's code is not public yet.
 
+**Thanks for using Takumi.** It's built by one person in their spare time, so not every request can be built right away. Requests with the most 👍 come first: if yours is already filed, add a 👍 instead of a new issue.
+
 ## How to file
 
 1. Open **[Issues → New issue](../../issues/new/choose)**.
